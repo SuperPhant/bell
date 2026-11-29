@@ -1,12 +1,12 @@
 {
  "latest": {
-  "at": "2026-11-28T04:33:27.131Z",
+  "at": "2026-11-29T04:37:28.858Z",
   "keeper": "0x34F6607BE52Fb011C4610aCbEB967dD287d28196",
   "market": {
-   "totalAssets": 300513.925115,
-   "totalDebt": 20313.925115,
-   "utilization": 0.0675,
-   "borrowApr": 0.0335
+   "totalAssets": 300515.793473,
+   "totalDebt": 20315.793473,
+   "utilization": 0.0676,
+   "borrowApr": 0.03352
   },
   "prices": [
    {
@@ -16,7 +16,7 @@
     "high": 358.41424808,
     "updatedAt": 1795792669,
     "confirmed": true,
-    "stale": false,
+    "stale": true,
     "paused": false
    },
    {
@@ -26,7 +26,7 @@
     "high": 254.454,
     "updatedAt": 1795795451,
     "confirmed": true,
-    "stale": false,
+    "stale": true,
     "paused": false
    },
    {
@@ -36,7 +36,7 @@
     "high": 276.02905646,
     "updatedAt": 1795802575,
     "confirmed": true,
-    "stale": false,
+    "stale": true,
     "paused": false
    },
    {
@@ -46,7 +46,7 @@
     "high": 631.979248,
     "updatedAt": 1795798992,
     "confirmed": true,
-    "stale": false,
+    "stale": true,
     "paused": false
    },
    {
@@ -56,7 +56,7 @@
     "high": 494.9,
     "updatedAt": 1795807660,
     "confirmed": true,
-    "stale": false,
+    "stale": true,
     "paused": false
    },
    {
@@ -66,7 +66,7 @@
     "high": 82.06,
     "updatedAt": 1795809722,
     "confirmed": true,
-    "stale": false,
+    "stale": true,
     "paused": false
    },
    {
@@ -76,7 +76,7 @@
     "high": 149.61143864,
     "updatedAt": 1795804516,
     "confirmed": true,
-    "stale": false,
+    "stale": true,
     "paused": false
    },
    {
@@ -86,7 +86,7 @@
     "high": 684.44,
     "updatedAt": 1795808501,
     "confirmed": true,
-    "stale": false,
+    "stale": true,
     "paused": false
    },
    {
@@ -96,7 +96,7 @@
     "high": 132.307,
     "updatedAt": 1795805860,
     "confirmed": true,
-    "stale": false,
+    "stale": true,
     "paused": false
    },
    {
@@ -106,7 +106,7 @@
     "high": 399.1085,
     "updatedAt": 1795804868,
     "confirmed": true,
-    "stale": false,
+    "stale": true,
     "paused": false
    }
   ],
@@ -114,70 +114,70 @@
    {
     "account": "0xEF01340206CE5c852c2526827781aC946497F16c",
     "name": "Conservative: AAPL + MSFT at 25% LTV",
-    "debt": 5003.431205,
-    "borrowPower": 10061.287746,
-    "healthFactor": 2.627495837029301,
+    "debt": 5003.891397,
+    "borrowPower": 0,
+    "healthFactor": 2.627254194581793,
     "collateral": [
      {
       "ticker": "AAPL",
       "balance": 28.60209525,
       "valueLow": 10248.952013,
       "valueHigh": 10251.398462,
-      "live": true
+      "live": false
      },
      {
       "ticker": "MSFT",
       "balance": 20.15352181,
       "valueLow": 9873.623481,
       "valueHigh": 9973.977943,
-      "live": true
+      "live": false
      }
     ]
    },
    {
     "account": "0x2C7e37B7ef7800A8B27cE53A3c3F0df36918d39f",
     "name": "Levered on NVDA at 40% LTV",
-    "debt": 7905.421199,
-    "borrowPower": 8730.667465,
-    "healthFactor": 1.5190440726319612,
+    "debt": 7906.148303,
+    "borrowPower": 0,
+    "healthFactor": 1.5189043708481014,
     "collateral": [
      {
       "ticker": "NVDA",
       "balance": 145.93783523,
       "valueLow": 21826.668663,
       "valueHigh": 21833.96948,
-      "live": true
+      "live": false
      }
     ]
    },
    {
     "account": "0x625863EA8B9A28637C6bA39a903aFEAd012d33e1",
     "name": "Levered on MSTR at 30% LTV",
-    "debt": 5904.048664,
-    "borrowPower": 6053.203208,
-    "healthFactor": 1.5477021632150962,
+    "debt": 5904.591685,
+    "borrowPower": 0,
+    "healthFactor": 1.547559827415907,
     "collateral": [
      {
       "ticker": "MSTR",
       "balance": 247.45332386,
       "valueLow": 20177.344027,
       "valueHigh": 20306.019755,
-      "live": true
+      "live": false
      }
     ]
    },
    {
     "account": "0xA01d92d0194e26DB71E917c6d082885aFa825F1d",
-    "debt": 1501.024035,
-    "borrowPower": 2208.253975,
-    "healthFactor": 2.0235284553588113,
+    "debt": 1501.16209,
+    "borrowPower": 0,
+    "healthFactor": 2.023342360717356,
     "collateral": [
      {
       "ticker": "NVDA",
       "balance": 36.9121612,
       "valueLow": 5520.634939,
       "valueHigh": 5522.48154,
-      "live": true
+      "live": false
      }
     ]
    }
@@ -185,6 +185,16 @@
   "log": []
  },
  "history": [
+  {
+   "at": "2026-11-29T04:37:28.858Z",
+   "log": [],
+   "market": {
+    "totalAssets": 300515.793473,
+    "totalDebt": 20315.793473,
+    "utilization": 0.0676,
+    "borrowApr": 0.03352
+   }
+  },
   {
    "at": "2026-11-28T04:33:27.131Z",
    "log": [],

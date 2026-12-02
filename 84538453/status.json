@@ -1,10 +1,10 @@
 {
  "latest": {
-  "at": "2026-12-02T04:52:01.660Z",
+  "at": "2026-12-02T13:53:49.184Z",
   "keeper": "0x34F6607BE52Fb011C4610aCbEB967dD287d28196",
   "market": {
-   "totalAssets": 300521.401781,
-   "totalDebt": 20321.401781,
+   "totalAssets": 300522.102796,
+   "totalDebt": 20322.102796,
    "utilization": 0.0676,
    "borrowApr": 0.03352
   },
@@ -114,9 +114,9 @@
    {
     "account": "0xEF01340206CE5c852c2526827781aC946497F16c",
     "name": "Conservative: AAPL + MSFT at 25% LTV",
-    "debt": 5005.272755,
+    "debt": 5005.445413,
     "borrowPower": 9840.618695,
-    "healthFactor": 2.5845439076376566,
+    "healthFactor": 2.5844547562944324,
     "collateral": [
      {
       "ticker": "AAPL",
@@ -137,9 +137,9 @@
    {
     "account": "0x2C7e37B7ef7800A8B27cE53A3c3F0df36918d39f",
     "name": "Levered on NVDA at 40% LTV",
-    "debt": 7908.330847,
+    "debt": 7908.603656,
     "borrowPower": 9256.851951,
-    "healthFactor": 1.6104261396488335,
+    "healthFactor": 1.6103705876495376,
     "collateral": [
      {
       "ticker": "NVDA",
@@ -153,9 +153,9 @@
    {
     "account": "0x625863EA8B9A28637C6bA39a903aFEAd012d33e1",
     "name": "Levered on MSTR at 30% LTV",
-    "debt": 5906.221686,
+    "debt": 5906.425429,
     "borrowPower": 6357.941976,
-    "healthFactor": 1.6215104871022954,
+    "healthFactor": 1.6214545528633644,
     "collateral": [
      {
       "ticker": "MSTR",
@@ -168,9 +168,9 @@
    },
    {
     "account": "0xA01d92d0194e26DB71E917c6d082885aFa825F1d",
-    "debt": 1501.576496,
+    "debt": 1501.628295,
     "borrowPower": 2341.342194,
-    "healthFactor": 2.145259101072131,
+    "healthFactor": 2.1451850998851882,
     "collateral": [
      {
       "ticker": "NVDA",
@@ -185,6 +185,16 @@
   "log": []
  },
  "history": [
+  {
+   "at": "2026-12-02T13:53:49.184Z",
+   "log": [],
+   "market": {
+    "totalAssets": 300522.102796,
+    "totalDebt": 20322.102796,
+    "utilization": 0.0676,
+    "borrowApr": 0.03352
+   }
+  },
   {
    "at": "2026-12-02T04:52:01.660Z",
    "log": [],

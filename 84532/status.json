@@ -1,12 +1,12 @@
 {
  "latest": {
-  "at": "2026-12-03T13:58:51.638Z",
+  "at": "2026-12-03T14:59:07.136Z",
   "keeper": "0x34F6607BE52Fb011C4610aCbEB967dD287d28196",
   "market": {
-   "totalAssets": 300030.509872,
-   "totalDebt": 24088.098308,
-   "utilization": 0.0802,
-   "borrowApr": 0.036039999999999996
+   "totalAssets": 300030.608122,
+   "totalDebt": 23867.728056,
+   "utilization": 0.0795,
+   "borrowApr": 0.0359
   },
   "prices": [
    {
@@ -114,9 +114,9 @@
    {
     "account": "0xEF01340206CE5c852c2526827781aC946497F16c",
     "name": "Conservative: AAPL + MSFT at 25% LTV",
-    "debt": 5006.293181,
+    "debt": 5006.313789,
     "borrowPower": 9941.223782,
-    "healthFactor": 2.60999580659597,
+    "healthFactor": 2.6099850628040606,
     "collateral": [
      {
       "ticker": "AAPL",
@@ -137,9 +137,9 @@
    {
     "account": "0x2C7e37B7ef7800A8B27cE53A3c3F0df36918d39f",
     "name": "Levered on NVDA at 40% LTV",
-    "debt": 7909.943155,
+    "debt": 7909.975716,
     "borrowPower": 9412.628116,
-    "healthFactor": 1.6838065265463973,
+    "healthFactor": 1.6837995952451796,
     "collateral": [
      {
       "ticker": "NVDA",
@@ -153,9 +153,9 @@
    {
     "account": "0x625863EA8B9A28637C6bA39a903aFEAd012d33e1",
     "name": "Levered on MSTR at 30% LTV",
-    "debt": 5907.425832,
+    "debt": 5907.450149,
     "borrowPower": 5467.494532,
-    "healthFactor": 1.6463697120522731,
+    "healthFactor": 1.6463629350552138,
     "collateral": [
      {
       "ticker": "MSTR",
@@ -168,9 +168,9 @@
    },
    {
     "account": "0x68E3AF39a68265DC28961350f43c3ebA964CE425",
-    "debt": 5264.436142,
+    "debt": 5043.988405,
     "borrowPower": 7000.479807,
-    "healthFactor": 1.9590275831671395,
+    "healthFactor": 2.044646970595088,
     "collateral": [
      {
       "ticker": "MSTR",
@@ -196,11 +196,19 @@
     ]
    }
   ],
-  "log": [
-   "prints: new rounds for AAPL, AMZN, GOOGL, META, MSFT, MSTR, NVDA, SNDK, SPCX, TSLA recorded (0xae46c109182e042288ea4d17ad5e12d2f7f84569a21b9bcaf91273dc83271f81)"
-  ]
+  "log": []
  },
  "history": [
+  {
+   "at": "2026-12-03T14:59:07.136Z",
+   "log": [],
+   "market": {
+    "totalAssets": 300030.608122,
+    "totalDebt": 23867.728056,
+    "utilization": 0.0795,
+    "borrowApr": 0.0359
+   }
+  },
   {
    "at": "2026-12-03T13:58:51.638Z",
    "log": [

@@ -1,10 +1,10 @@
 {
  "latest": {
-  "at": "2026-12-04T14:05:36.796Z",
+  "at": "2026-12-04T15:05:47.821Z",
   "keeper": "0x34F6607BE52Fb011C4610aCbEB967dD287d28196",
   "market": {
-   "totalAssets": 300525.844364,
-   "totalDebt": 20325.844364,
+   "totalAssets": 300525.922233,
+   "totalDebt": 20325.922233,
    "utilization": 0.0676,
    "borrowApr": 0.03352
   },
@@ -114,9 +114,9 @@
    {
     "account": "0xEF01340206CE5c852c2526827781aC946497F16c",
     "name": "Conservative: AAPL + MSFT at 25% LTV",
-    "debt": 5006.366987,
+    "debt": 5006.386167,
     "borrowPower": 0,
-    "healthFactor": 2.5839790088484778,
+    "healthFactor": 2.583969109348971,
     "collateral": [
      {
       "ticker": "AAPL",
@@ -137,9 +137,9 @@
    {
     "account": "0x2C7e37B7ef7800A8B27cE53A3c3F0df36918d39f",
     "name": "Levered on NVDA at 40% LTV",
-    "debt": 7910.059734,
+    "debt": 7910.090038,
     "borrowPower": 0,
-    "healthFactor": 1.6100741518117088,
+    "healthFactor": 1.6100679835270415,
     "collateral": [
      {
       "ticker": "NVDA",
@@ -153,9 +153,9 @@
    {
     "account": "0x625863EA8B9A28637C6bA39a903aFEAd012d33e1",
     "name": "Levered on MSTR at 30% LTV",
-    "debt": 5907.51288,
+    "debt": 5907.535512,
     "borrowPower": 0,
-    "healthFactor": 1.621156076599193,
+    "healthFactor": 1.6211498658867478,
     "collateral": [
      {
       "ticker": "MSTR",
@@ -168,9 +168,9 @@
    },
    {
     "account": "0xA01d92d0194e26DB71E917c6d082885aFa825F1d",
-    "debt": 1501.904765,
+    "debt": 1501.910519,
     "borrowPower": 0,
-    "healthFactor": 2.1447902151106097,
+    "healthFactor": 2.1447819981611036,
     "collateral": [
      {
       "ticker": "NVDA",
@@ -185,6 +185,16 @@
   "log": []
  },
  "history": [
+  {
+   "at": "2026-12-04T15:05:47.821Z",
+   "log": [],
+   "market": {
+    "totalAssets": 300525.922233,
+    "totalDebt": 20325.922233,
+    "utilization": 0.0676,
+    "borrowApr": 0.03352
+   }
+  },
   {
    "at": "2026-12-04T14:05:36.796Z",
    "log": [],

@@ -1,10 +1,10 @@
 {
  "latest": {
-  "at": "2026-12-07T17:19:06.355Z",
+  "at": "2026-12-07T18:19:16.442Z",
   "keeper": "0x34F6607BE52Fb011C4610aCbEB967dD287d28196",
   "market": {
-   "totalAssets": 300040.074311,
-   "totalDebt": 23320.640636,
+   "totalAssets": 300040.169187,
+   "totalDebt": 23320.735512,
    "utilization": 0.0777,
    "borrowApr": 0.03554
   },
@@ -114,9 +114,9 @@
    {
     "account": "0xEF01340206CE5c852c2526827781aC946497F16c",
     "name": "Conservative: AAPL + MSFT at 25% LTV",
-    "debt": 5008.321753,
+    "debt": 5008.342123,
     "borrowPower": 9756.167031,
-    "healthFactor": 2.538879716620315,
+    "healthFactor": 2.5388693904527817,
     "collateral": [
      {
       "ticker": "AAPL",
@@ -137,9 +137,9 @@
    {
     "account": "0x2C7e37B7ef7800A8B27cE53A3c3F0df36918d39f",
     "name": "Levered on NVDA at 40% LTV",
-    "debt": 7913.148299,
+    "debt": 7913.180483,
     "borrowPower": 8338.233421,
-    "healthFactor": 1.455613548207559,
+    "healthFactor": 1.4556076280258399,
     "collateral": [
      {
       "ticker": "NVDA",
@@ -153,9 +153,9 @@
    {
     "account": "0x625863EA8B9A28637C6bA39a903aFEAd012d33e1",
     "name": "Levered on MSTR at 30% LTV",
-    "debt": 5909.819547,
+    "debt": 5909.843583,
     "borrowPower": 4898.397321,
-    "healthFactor": 1.2773137917268458,
+    "healthFactor": 1.2773085967476783,
     "collateral": [
      {
       "ticker": "MSTR",
@@ -168,9 +168,9 @@
    },
    {
     "account": "0x68E3AF39a68265DC28961350f43c3ebA964CE425",
-    "debt": 4489.35104,
+    "debt": 4489.369304,
     "borrowPower": 6175.525746,
-    "healthFactor": 1.9534314135523694,
+    "healthFactor": 1.953423466451358,
     "collateral": [
      {
       "ticker": "MSTR",
@@ -199,6 +199,16 @@
   "log": []
  },
  "history": [
+  {
+   "at": "2026-12-07T18:19:16.442Z",
+   "log": [],
+   "market": {
+    "totalAssets": 300040.169187,
+    "totalDebt": 23320.735512,
+    "utilization": 0.0777,
+    "borrowApr": 0.03554
+   }
+  },
   {
    "at": "2026-12-07T17:19:06.355Z",
    "log": [],

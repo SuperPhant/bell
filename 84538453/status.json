@@ -1,10 +1,10 @@
 {
  "latest": {
-  "at": "2026-12-10T17:28:57.161Z",
+  "at": "2026-12-10T18:29:06.066Z",
   "keeper": "0x34F6607BE52Fb011C4610aCbEB967dD287d28196",
   "market": {
-   "totalAssets": 300537.286436,
-   "totalDebt": 20337.286436,
+   "totalAssets": 300537.364262,
+   "totalDebt": 20337.364262,
    "utilization": 0.0676,
    "borrowApr": 0.03352
   },
@@ -114,9 +114,9 @@
    {
     "account": "0xEF01340206CE5c852c2526827781aC946497F16c",
     "name": "Conservative: AAPL + MSFT at 25% LTV",
-    "debt": 5009.185227,
+    "debt": 5009.204396,
     "borrowPower": 0,
-    "healthFactor": 2.5825252249151855,
+    "healthFactor": 2.5825153422228215,
     "collateral": [
      {
       "ticker": "AAPL",
@@ -137,9 +137,9 @@
    {
     "account": "0x2C7e37B7ef7800A8B27cE53A3c3F0df36918d39f",
     "name": "Levered on NVDA at 40% LTV",
-    "debt": 7914.512553,
+    "debt": 7914.54284,
     "borrowPower": 0,
-    "healthFactor": 1.6091683008541688,
+    "healthFactor": 1.6091621429646592,
     "collateral": [
      {
       "ticker": "NVDA",
@@ -153,9 +153,9 @@
    {
     "account": "0x625863EA8B9A28637C6bA39a903aFEAd012d33e1",
     "name": "Levered on MSTR at 30% LTV",
-    "debt": 5910.83841,
+    "debt": 5910.861023,
     "borrowPower": 0,
-    "healthFactor": 1.6202439888726377,
+    "healthFactor": 1.6202377903548282,
     "collateral": [
      {
       "ticker": "MSTR",
@@ -168,9 +168,9 @@
    },
    {
     "account": "0xA01d92d0194e26DB71E917c6d082885aFa825F1d",
-    "debt": 1502.750235,
+    "debt": 1502.755984,
     "borrowPower": 0,
-    "healthFactor": 2.143583523711776,
+    "healthFactor": 2.1435753231377586,
     "collateral": [
      {
       "ticker": "NVDA",
@@ -182,11 +182,19 @@
     ]
    }
   ],
-  "log": [
-   "registry: mirrored MSFT (0xf7609c61c7833b51249acd06513ad2b8d79c225368b6938ecb1fea6f136ed777)"
-  ]
+  "log": []
  },
  "history": [
+  {
+   "at": "2026-12-10T18:29:06.066Z",
+   "log": [],
+   "market": {
+    "totalAssets": 300537.364262,
+    "totalDebt": 20337.364262,
+    "utilization": 0.0676,
+    "borrowApr": 0.03352
+   }
+  },
   {
    "at": "2026-12-10T17:28:57.161Z",
    "log": [

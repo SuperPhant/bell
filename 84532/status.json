@@ -1,10 +1,10 @@
 {
  "latest": {
-  "at": "2026-12-11T22:35:19.315Z",
+  "at": "2026-12-11T23:35:33.016Z",
   "keeper": "0x34F6607BE52Fb011C4610aCbEB967dD287d28196",
   "market": {
-   "totalAssets": 300049.581458,
-   "totalDebt": 23094.045128,
+   "totalAssets": 300049.675086,
+   "totalDebt": 23094.138756,
    "utilization": 0.0769,
    "borrowApr": 0.035379999999999995
   },
@@ -114,9 +114,9 @@
    {
     "account": "0xEF01340206CE5c852c2526827781aC946497F16c",
     "name": "Conservative: AAPL + MSFT at 25% LTV",
-    "debt": 5010.37461,
+    "debt": 5010.394923,
     "borrowPower": 9519.008855,
-    "healthFactor": 2.4828698249770187,
+    "healthFactor": 2.482859758997085,
     "collateral": [
      {
       "ticker": "AAPL",
@@ -137,9 +137,9 @@
    {
     "account": "0x2C7e37B7ef7800A8B27cE53A3c3F0df36918d39f",
     "name": "Levered on NVDA at 40% LTV",
-    "debt": 7916.391822,
+    "debt": 7916.423908,
     "borrowPower": 8142.81167,
-    "healthFactor": 1.4215696626745364,
+    "healthFactor": 1.4215639009209056,
     "collateral": [
      {
       "ticker": "NVDA",
@@ -153,9 +153,9 @@
    {
     "account": "0x625863EA8B9A28637C6bA39a903aFEAd012d33e1",
     "name": "Levered on MSTR at 30% LTV",
-    "debt": 5912.241925,
+    "debt": 5912.265888,
     "borrowPower": 4676.846274,
-    "healthFactor": 1.1866532178484896,
+    "healthFactor": 1.1866484082253101,
     "collateral": [
      {
       "ticker": "MSTR",
@@ -168,9 +168,9 @@
    },
    {
     "account": "0x68E3AF39a68265DC28961350f43c3ebA964CE425",
-    "debt": 4255.036769,
+    "debt": 4255.054019,
     "borrowPower": 5929.276925,
-    "healthFactor": 1.956240145712358,
+    "healthFactor": 1.9562322151097467,
     "collateral": [
      {
       "ticker": "MSTR",
@@ -199,6 +199,16 @@
   "log": []
  },
  "history": [
+  {
+   "at": "2026-12-11T23:35:33.016Z",
+   "log": [],
+   "market": {
+    "totalAssets": 300049.675086,
+    "totalDebt": 23094.138756,
+    "utilization": 0.0769,
+    "borrowApr": 0.035379999999999995
+   }
+  },
   {
    "at": "2026-12-11T22:35:19.315Z",
    "log": [],

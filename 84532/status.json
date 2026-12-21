@@ -1,20 +1,20 @@
 {
  "latest": {
-  "at": "2026-12-21T15:09:19.697Z",
+  "at": "2026-12-21T16:09:41.182Z",
   "keeper": "0x34F6607BE52Fb011C4610aCbEB967dD287d28196",
   "market": {
-   "totalAssets": 300071.210435,
-   "totalDebt": 23014.641164,
+   "totalAssets": 300071.303752,
+   "totalDebt": 23014.734481,
    "utilization": 0.0766,
    "borrowApr": 0.03532
   },
   "prices": [
    {
     "ticker": "AAPL",
-    "latest": 337.03321723,
+    "latest": 340.50029749,
     "low": 337.03321723,
-    "high": 338.7398439,
-    "updatedAt": 1797828072,
+    "high": 340.50029749,
+    "updatedAt": 1797863702,
     "confirmed": true,
     "stale": false,
     "paused": false
@@ -31,80 +31,80 @@
    },
    {
     "ticker": "GOOGL",
-    "latest": 292.97309321,
-    "low": 291.33973591,
-    "high": 292.97309321,
-    "updatedAt": 1797844745,
+    "latest": 295.86804469,
+    "low": 292.97309321,
+    "high": 295.86804469,
+    "updatedAt": 1797866598,
     "confirmed": true,
     "stale": false,
     "paused": false
    },
    {
     "ticker": "META",
-    "latest": 728.74360238,
-    "low": 728.51418072,
-    "high": 728.74360238,
-    "updatedAt": 1797860955,
+    "latest": 729.94397894,
+    "low": 728.74360238,
+    "high": 729.94397894,
+    "updatedAt": 1797867858,
     "confirmed": true,
     "stale": false,
     "paused": false
    },
    {
     "ticker": "MSFT",
-    "latest": 459.56317147,
-    "low": 457.26911406,
-    "high": 459.56317147,
-    "updatedAt": 1797827617,
+    "latest": 464.68733386,
+    "low": 459.56317147,
+    "high": 464.68733386,
+    "updatedAt": 1797866039,
     "confirmed": true,
     "stale": false,
     "paused": false
    },
    {
     "ticker": "MSTR",
-    "latest": 58.025,
+    "latest": 59.61499999,
     "low": 58.025,
-    "high": 60.02967162,
-    "updatedAt": 1797860861,
+    "high": 59.61499999,
+    "updatedAt": 1797868125,
     "confirmed": true,
     "stale": false,
     "paused": false
    },
    {
     "ticker": "NVDA",
-    "latest": 142.65602405,
-    "low": 140.61886811,
-    "high": 142.65602405,
-    "updatedAt": 1797860954,
+    "latest": 143.36207867,
+    "low": 142.65602405,
+    "high": 143.36207867,
+    "updatedAt": 1797867167,
     "confirmed": true,
     "stale": false,
     "paused": false
    },
    {
     "ticker": "SNDK",
-    "latest": 726.04,
-    "low": 726.04,
-    "high": 738.22040848,
-    "updatedAt": 1797860911,
+    "latest": 709.31999992,
+    "low": 709.31999992,
+    "high": 726.04,
+    "updatedAt": 1797865924,
     "confirmed": true,
     "stale": false,
     "paused": false
    },
    {
     "ticker": "SPCX",
-    "latest": 154.115,
-    "low": 154.115,
-    "high": 155.76002045,
-    "updatedAt": 1797857097,
+    "latest": 152.13,
+    "low": 152.13,
+    "high": 154.115,
+    "updatedAt": 1797866493,
     "confirmed": true,
     "stale": false,
     "paused": false
    },
    {
     "ticker": "TSLA",
-    "latest": 399.5505,
-    "low": 399.5505,
-    "high": 403.90632994,
-    "updatedAt": 1797858003,
+    "latest": 396.5945,
+    "low": 396.5945,
+    "high": 399.5505,
+    "updatedAt": 1797867248,
     "confirmed": true,
     "stale": false,
     "paused": false
@@ -114,22 +114,22 @@
    {
     "account": "0xEF01340206CE5c852c2526827781aC946497F16c",
     "name": "Conservative: AAPL + MSFT at 25% LTV",
-    "debt": 5015.077671,
-    "borrowPower": 9666.424685,
-    "healthFactor": 2.5183449608431796,
+    "debt": 5015.097999,
+    "borrowPower": 9690.203664,
+    "healthFactor": 2.5387735024397875,
     "collateral": [
      {
       "ticker": "AAPL",
       "balance": 29.23519643,
       "valueLow": 9853.232309,
-      "valueHigh": 9903.125875,
+      "valueHigh": 9954.593081,
       "live": true
      },
      {
       "ticker": "MSFT",
       "balance": 20.73093671,
-      "valueLow": 9479.617063,
-      "valueHigh": 9527.175021,
+      "valueLow": 9527.175021,
+      "valueHigh": 9633.403708,
       "live": true
      }
     ]
@@ -137,15 +137,15 @@
    {
     "account": "0x2C7e37B7ef7800A8B27cE53A3c3F0df36918d39f",
     "name": "Levered on NVDA at 40% LTV",
-    "debt": 7923.822649,
-    "borrowPower": 8947.051309,
-    "healthFactor": 1.5750501896423754,
+    "debt": 7923.854777,
+    "borrowPower": 9076.667903,
+    "healthFactor": 1.5828392468026171,
     "collateral": [
      {
       "ticker": "NVDA",
       "balance": 159.06562593,
-      "valueLow": 22367.628273,
-      "valueHigh": 22691.669758,
+      "valueLow": 22691.669758,
+      "valueHigh": 22803.978778,
       "live": true
      }
     ]
@@ -153,52 +153,66 @@
    {
     "account": "0x625863EA8B9A28637C6bA39a903aFEAd012d33e1",
     "name": "Levered on MSTR at 30% LTV",
-    "debt": 5917.79153,
+    "debt": 5917.815524,
     "borrowPower": 4471.478086,
-    "healthFactor": 1.172555808501081,
+    "healthFactor": 1.1644513322615697,
     "collateral": [
      {
       "ticker": "MSTR",
       "balance": 256.87077908,
       "valueLow": 14904.926956,
-      "valueHigh": 15419.868516,
+      "valueHigh": 15313.351492,
       "live": true
      }
     ]
    },
    {
     "account": "0x68E3AF39a68265DC28961350f43c3ebA964CE425",
-    "debt": 4157.949318,
-    "borrowPower": 6490.755889,
-    "healthFactor": 2.213159080646591,
+    "debt": 4157.966177,
+    "borrowPower": 6499.702384,
+    "healthFactor": 2.2026697282102496,
     "collateral": [
      {
       "ticker": "MSTR",
       "balance": 60,
       "valueLow": 3481.5,
-      "valueHigh": 3601.780297,
+      "valueHigh": 3576.899999,
       "live": true
      },
      {
       "ticker": "NVDA",
       "balance": 40,
-      "valueLow": 5624.754724,
-      "valueHigh": 5706.240962,
+      "valueLow": 5706.240962,
+      "valueHigh": 5734.483146,
       "live": true
      },
      {
       "ticker": "TSLA",
       "balance": 20,
-      "valueLow": 7991.01,
-      "valueHigh": 8078.126598,
+      "valueLow": 7931.89,
+      "valueHigh": 7991.01,
       "live": true
      }
     ]
    }
   ],
-  "log": []
+  "log": [
+   "prints: new rounds for AAPL, GOOGL, META, MSFT, MSTR, NVDA, SNDK, SPCX, TSLA recorded (0x52676c42bde11b27bea460f3234480f40b2f784fe2848e0cb05caf373d81daab)"
+  ]
  },
  "history": [
+  {
+   "at": "2026-12-21T16:09:41.182Z",
+   "log": [
+    "prints: new rounds for AAPL, GOOGL, META, MSFT, MSTR, NVDA, SNDK, SPCX, TSLA recorded (0x52676c42bde11b27bea460f3234480f40b2f784fe2848e0cb05caf373d81daab)"
+   ],
+   "market": {
+    "totalAssets": 300071.303752,
+    "totalDebt": 23014.734481,
+    "utilization": 0.0766,
+    "borrowApr": 0.03532
+   }
+  },
   {
    "at": "2026-12-21T15:09:19.697Z",
    "log": [],

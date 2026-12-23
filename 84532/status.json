@@ -1,10 +1,10 @@
 {
  "latest": {
-  "at": "2026-12-23T19:25:39.517Z",
+  "at": "2026-12-23T20:27:33.183Z",
   "keeper": "0x34F6607BE52Fb011C4610aCbEB967dD287d28196",
   "market": {
-   "totalAssets": 300076.058664,
-   "totalDebt": 23019.489393,
+   "totalAssets": 300076.154351,
+   "totalDebt": 23019.58508,
    "utilization": 0.0767,
    "borrowApr": 0.03534
   },
@@ -61,40 +61,40 @@
    },
    {
     "ticker": "MSTR",
-    "latest": 60.515,
-    "low": 59.5,
-    "high": 60.515,
-    "updatedAt": 1798048482,
+    "latest": 61.135,
+    "low": 60.515,
+    "high": 61.135,
+    "updatedAt": 1798056076,
     "confirmed": true,
     "stale": false,
     "paused": false
    },
    {
     "ticker": "NVDA",
-    "latest": 138.86366009,
-    "low": 135.6729446,
-    "high": 138.86366009,
-    "updatedAt": 1798049050,
+    "latest": 139.62138786,
+    "low": 138.86366009,
+    "high": 139.62138786,
+    "updatedAt": 1798055539,
     "confirmed": true,
     "stale": false,
     "paused": false
    },
    {
     "ticker": "SNDK",
-    "latest": 684.92,
-    "low": 680.56,
-    "high": 684.92,
-    "updatedAt": 1798046666,
+    "latest": 692.28,
+    "low": 684.92,
+    "high": 692.28,
+    "updatedAt": 1798052524,
     "confirmed": true,
     "stale": false,
     "paused": false
    },
    {
     "ticker": "SPCX",
-    "latest": 157.285,
-    "low": 157.285,
-    "high": 158.33499999,
-    "updatedAt": 1798047909,
+    "latest": 155.626,
+    "low": 155.626,
+    "high": 157.285,
+    "updatedAt": 1798055718,
     "confirmed": true,
     "stale": false,
     "paused": false
@@ -114,9 +114,9 @@
    {
     "account": "0xEF01340206CE5c852c2526827781aC946497F16c",
     "name": "Conservative: AAPL + MSFT at 25% LTV",
-    "debt": 5016.134133,
+    "debt": 5016.154984,
     "borrowPower": 9720.335685,
-    "healthFactor": 2.5324888882910583,
+    "healthFactor": 2.5324783613185105,
     "collateral": [
      {
       "ticker": "AAPL",
@@ -137,15 +137,15 @@
    {
     "account": "0x2C7e37B7ef7800A8B27cE53A3c3F0df36918d39f",
     "name": "Levered on NVDA at 40% LTV",
-    "debt": 7925.49186,
-    "borrowPower": 8632.360741,
-    "healthFactor": 1.5328561899500834,
+    "debt": 7925.524805,
+    "borrowPower": 8835.374004,
+    "healthFactor": 1.5412140141551167,
     "collateral": [
      {
       "ticker": "NVDA",
       "balance": 159.06562593,
-      "valueLow": 21580.901854,
-      "valueHigh": 22088.435011,
+      "valueLow": 22088.435011,
+      "valueHigh": 22208.963453,
       "live": true
      }
     ]
@@ -153,37 +153,37 @@
    {
     "account": "0x625863EA8B9A28637C6bA39a903aFEAd012d33e1",
     "name": "Levered on MSTR at 30% LTV",
-    "debt": 5919.038156,
-    "borrowPower": 4585.143406,
-    "healthFactor": 1.1817867453530908,
+    "debt": 5919.062767,
+    "borrowPower": 4663.360558,
+    "healthFactor": 1.1938896516520079,
     "collateral": [
      {
       "ticker": "MSTR",
       "balance": 256.87077908,
-      "valueLow": 15283.811355,
-      "valueHigh": 15544.535196,
+      "valueLow": 15544.535196,
+      "valueHigh": 15703.795079,
       "live": true
      }
     ]
    },
    {
     "account": "0x68E3AF39a68265DC28961350f43c3ebA964CE425",
-    "debt": 4158.82522,
-    "borrowPower": 6368.035113,
-    "healthFactor": 2.166665595290393,
+    "debt": 4158.842512,
+    "borrowPower": 6437.356561,
+    "healthFactor": 2.1746900744386735,
     "collateral": [
      {
       "ticker": "MSTR",
       "balance": 60,
-      "valueLow": 3570,
-      "valueHigh": 3630.9,
+      "valueLow": 3630.9,
+      "valueHigh": 3668.1,
       "live": true
      },
      {
       "ticker": "NVDA",
       "balance": 40,
-      "valueLow": 5426.917784,
-      "valueHigh": 5554.546403,
+      "valueLow": 5554.546403,
+      "valueHigh": 5584.855514,
       "live": true
      },
      {
@@ -197,10 +197,22 @@
    }
   ],
   "log": [
-   "registry: mirrored NVDA (0xf3f76bb77eb24884b7ad12e7b84b478060a06e40c91cf0f0b3aa37844b477db5)"
+   "prints: new rounds for MSTR, NVDA, SNDK, SPCX recorded (0xdb44f31e7db5e658cf645ad157fdc540642b72a12748f5cf2d7fe186dd12c799)"
   ]
  },
  "history": [
+  {
+   "at": "2026-12-23T20:27:33.183Z",
+   "log": [
+    "prints: new rounds for MSTR, NVDA, SNDK, SPCX recorded (0xdb44f31e7db5e658cf645ad157fdc540642b72a12748f5cf2d7fe186dd12c799)"
+   ],
+   "market": {
+    "totalAssets": 300076.154351,
+    "totalDebt": 23019.58508,
+    "utilization": 0.0767,
+    "borrowApr": 0.03534
+   }
+  },
   {
    "at": "2026-12-23T19:25:39.517Z",
    "log": [

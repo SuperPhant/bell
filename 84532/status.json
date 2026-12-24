@@ -1,10 +1,10 @@
 {
  "latest": {
-  "at": "2026-12-24T21:33:27.126Z",
+  "at": "2026-12-24T22:33:41.586Z",
   "keeper": "0x34F6607BE52Fb011C4610aCbEB967dD287d28196",
   "market": {
-   "totalAssets": 300078.482211,
-   "totalDebt": 23021.91294,
+   "totalAssets": 300078.575322,
+   "totalDebt": 23022.006051,
    "utilization": 0.0767,
    "borrowApr": 0.03534
   },
@@ -61,20 +61,20 @@
    },
    {
     "ticker": "MSTR",
-    "latest": 64.435,
+    "latest": 64.79499999,
     "low": 64.435,
-    "high": 65.43543535,
-    "updatedAt": 1798143095,
+    "high": 64.79499999,
+    "updatedAt": 1798145527,
     "confirmed": true,
     "stale": false,
     "paused": false
    },
    {
     "ticker": "NVDA",
-    "latest": 141.18133624,
+    "latest": 141.26641751,
     "low": 141.18133624,
-    "high": 141.94228667,
-    "updatedAt": 1798136284,
+    "high": 141.26641751,
+    "updatedAt": 1798144719,
     "confirmed": true,
     "stale": false,
     "paused": false
@@ -114,9 +114,9 @@
    {
     "account": "0xEF01340206CE5c852c2526827781aC946497F16c",
     "name": "Conservative: AAPL + MSFT at 25% LTV",
-    "debt": 5016.66225,
+    "debt": 5016.682539,
     "borrowPower": 9856.220315,
-    "healthFactor": 2.56304038168007,
+    "healthFactor": 2.5630300159601154,
     "collateral": [
      {
       "ticker": "AAPL",
@@ -137,15 +137,15 @@
    {
     "account": "0x2C7e37B7ef7800A8B27cE53A3c3F0df36918d39f",
     "name": "Levered on NVDA at 40% LTV",
-    "debt": 7926.326284,
+    "debt": 7926.358341,
     "borrowPower": 8982.839047,
-    "healthFactor": 1.5666748788864266,
+    "healthFactor": 1.5592087294454555,
     "collateral": [
      {
       "ticker": "NVDA",
       "balance": 159.06562593,
       "valueLow": 22457.097618,
-      "valueHigh": 22578.138675,
+      "valueHigh": 22470.631124,
       "live": true
      }
     ]
@@ -153,37 +153,37 @@
    {
     "account": "0x625863EA8B9A28637C6bA39a903aFEAd012d33e1",
     "name": "Levered on MSTR at 30% LTV",
-    "debt": 5919.661333,
+    "debt": 5919.685275,
     "borrowPower": 4965.440595,
-    "healthFactor": 1.2777425328091823,
+    "healthFactor": 1.2652317832893574,
     "collateral": [
      {
       "ticker": "MSTR",
       "balance": 256.87077908,
       "valueLow": 16551.46865,
-      "valueHigh": 16808.451257,
+      "valueHigh": 16643.942127,
       "live": true
      }
     ]
    },
    {
     "account": "0x68E3AF39a68265DC28961350f43c3ebA964CE425",
-    "debt": 4159.263076,
+    "debt": 4159.279898,
     "borrowPower": 6556.011378,
-    "healthFactor": 2.2179931015260452,
+    "healthFactor": 2.210251812680484,
     "collateral": [
      {
       "ticker": "MSTR",
       "balance": 60,
       "valueLow": 3866.1,
-      "valueHigh": 3926.126121,
+      "valueHigh": 3887.699999,
       "live": true
      },
      {
       "ticker": "NVDA",
       "balance": 40,
       "valueLow": 5647.253449,
-      "valueHigh": 5677.691466,
+      "valueHigh": 5650.6567,
       "live": true
      },
      {
@@ -196,9 +196,23 @@
     ]
    }
   ],
-  "log": []
+  "log": [
+   "prints: new rounds for MSTR, NVDA recorded (0xaef917f528f2187ea7747e956324d49f66b8ecab43aa5e05fe1e9e4a6bc7895c)"
+  ]
  },
  "history": [
+  {
+   "at": "2026-12-24T22:33:41.586Z",
+   "log": [
+    "prints: new rounds for MSTR, NVDA recorded (0xaef917f528f2187ea7747e956324d49f66b8ecab43aa5e05fe1e9e4a6bc7895c)"
+   ],
+   "market": {
+    "totalAssets": 300078.575322,
+    "totalDebt": 23022.006051,
+    "utilization": 0.0767,
+    "borrowApr": 0.03534
+   }
+  },
   {
    "at": "2026-12-24T21:33:27.126Z",
    "log": [],

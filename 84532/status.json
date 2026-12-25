@@ -1,10 +1,10 @@
 {
  "latest": {
-  "at": "2026-12-25T20:40:13.695Z",
+  "at": "2026-12-25T21:40:26.610Z",
   "keeper": "0x34F6607BE52Fb011C4610aCbEB967dD287d28196",
   "market": {
-   "totalAssets": 300080.625913,
-   "totalDebt": 23024.056642,
+   "totalAssets": 300080.718997,
+   "totalDebt": 23024.149726,
    "utilization": 0.0767,
    "borrowApr": 0.03534
   },
@@ -56,7 +56,7 @@
     "high": 466.80302658,
     "updatedAt": 1798139137,
     "confirmed": true,
-    "stale": false,
+    "stale": true,
     "paused": false
    },
    {
@@ -114,9 +114,9 @@
    {
     "account": "0xEF01340206CE5c852c2526827781aC946497F16c",
     "name": "Conservative: AAPL + MSFT at 25% LTV",
-    "debt": 5017.12938,
-    "borrowPower": 4829.718256,
-    "healthFactor": 2.5628017446103812,
+    "debt": 5017.149664,
+    "borrowPower": 0,
+    "healthFactor": 2.5627913833746057,
     "collateral": [
      {
       "ticker": "AAPL",
@@ -130,16 +130,16 @@
       "balance": 20.73093671,
       "valueLow": 9659.436512,
       "valueHigh": 9677.264,
-      "live": true
+      "live": false
      }
     ]
    },
    {
     "account": "0x2C7e37B7ef7800A8B27cE53A3c3F0df36918d39f",
     "name": "Levered on NVDA at 40% LTV",
-    "debt": 7927.064349,
+    "debt": 7927.096398,
     "borrowPower": 8982.839047,
-    "healthFactor": 1.5590698616643714,
+    "healthFactor": 1.5590635583942347,
     "collateral": [
      {
       "ticker": "NVDA",
@@ -153,9 +153,9 @@
    {
     "account": "0x625863EA8B9A28637C6bA39a903aFEAd012d33e1",
     "name": "Levered on MSTR at 30% LTV",
-    "debt": 5920.212547,
+    "debt": 5920.236481,
     "borrowPower": 4965.440595,
-    "healthFactor": 1.2651190979275495,
+    "healthFactor": 1.2651139833750165,
     "collateral": [
      {
       "ticker": "MSTR",
@@ -168,9 +168,9 @@
    },
    {
     "account": "0x68E3AF39a68265DC28961350f43c3ebA964CE425",
-    "debt": 4159.650369,
+    "debt": 4159.667186,
     "borrowPower": 6556.011378,
-    "healthFactor": 2.210054960991843,
+    "healthFactor": 2.210046026023583,
     "collateral": [
      {
       "ticker": "MSTR",
@@ -199,6 +199,16 @@
   "log": []
  },
  "history": [
+  {
+   "at": "2026-12-25T21:40:26.610Z",
+   "log": [],
+   "market": {
+    "totalAssets": 300080.718997,
+    "totalDebt": 23024.149726,
+    "utilization": 0.0767,
+    "borrowApr": 0.03534
+   }
+  },
   {
    "at": "2026-12-25T20:40:13.695Z",
    "log": [],

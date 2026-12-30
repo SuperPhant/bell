@@ -1,10 +1,10 @@
 {
  "latest": {
-  "at": "2026-12-30T22:12:12.144Z",
+  "at": "2026-12-30T23:12:15.217Z",
   "keeper": "0x34F6607BE52Fb011C4610aCbEB967dD287d28196",
   "market": {
-   "totalAssets": 300091.898057,
-   "totalDebt": 23035.328786,
+   "totalAssets": 300091.990884,
+   "totalDebt": 23035.421613,
    "utilization": 0.0767,
    "borrowApr": 0.03534
   },
@@ -114,9 +114,9 @@
    {
     "account": "0xEF01340206CE5c852c2526827781aC946497F16c",
     "name": "Conservative: AAPL + MSFT at 25% LTV",
-    "debt": 5019.585666,
+    "debt": 5019.605894,
     "borrowPower": 9711.454246,
-    "healthFactor": 2.52814897551347,
+    "healthFactor": 2.528138787582673,
     "collateral": [
      {
       "ticker": "AAPL",
@@ -137,9 +137,9 @@
    {
     "account": "0x2C7e37B7ef7800A8B27cE53A3c3F0df36918d39f",
     "name": "Levered on NVDA at 40% LTV",
-    "debt": 7930.945282,
+    "debt": 7930.977242,
     "borrowPower": 8623.538226,
-    "healthFactor": 1.5033594688971657,
+    "healthFactor": 1.5033534107069626,
     "collateral": [
      {
       "ticker": "NVDA",
@@ -153,9 +153,9 @@
    {
     "account": "0x625863EA8B9A28637C6bA39a903aFEAd012d33e1",
     "name": "Levered on MSTR at 30% LTV",
-    "debt": 5923.110971,
+    "debt": 5923.134833,
     "borrowPower": 4770.706857,
-    "healthFactor": 1.2363002768060076,
+    "healthFactor": 1.2362952962343952,
     "collateral": [
      {
       "ticker": "MSTR",
@@ -168,9 +168,9 @@
    },
    {
     "account": "0x68E3AF39a68265DC28961350f43c3ebA964CE425",
-    "debt": 4161.686855,
+    "debt": 4161.703626,
     "borrowPower": 6355.412528,
-    "healthFactor": 2.1518759390175215,
+    "healthFactor": 2.151867267301653,
     "collateral": [
      {
       "ticker": "MSTR",
@@ -196,11 +196,19 @@
     ]
    }
   ],
-  "log": [
-   "prints: new rounds for GOOGL, META, MSFT, MSTR, NVDA, SNDK, SPCX, TSLA recorded (0xd2cbbe15d372e196429df61f67e02a71863331dd0bc302bdb6acef50987746fe)"
-  ]
+  "log": []
  },
  "history": [
+  {
+   "at": "2026-12-30T23:12:15.217Z",
+   "log": [],
+   "market": {
+    "totalAssets": 300091.990884,
+    "totalDebt": 23035.421613,
+    "utilization": 0.0767,
+    "borrowApr": 0.03534
+   }
+  },
   {
    "at": "2026-12-30T22:12:12.144Z",
    "log": [
@@ -3495,18 +3503,6 @@
     "totalDebt": 24828.630935,
     "utilization": 0.0827,
     "borrowApr": 0.036539999999999996
-   }
-  },
-  {
-   "at": "2026-11-24T05:13:42.105Z",
-   "log": [
-    "prints: new rounds for AMZN, GOOGL, META, MSFT, MSTR, NVDA, SNDK, SPCX, TSLA recorded (0x0bb81924587e5028c69543cb3ec6e1e457f7434634e6c676d8ac77b924bbbf10)"
-   ],
-   "market": {
-    "totalAssets": 300007.987726,
-    "totalDebt": 24978.311661,
-    "utilization": 0.0832,
-    "borrowApr": 0.03664
    }
   }
  ]
